@@ -1,9 +1,6 @@
 {
   "expireAfterDays": 30,
   "demos": {
-    "airplane-rental-ventures": {
-      "created": "2026-10-20"
-    },
     "av-atlanta": {
       "created": "2026-10-31"
     },
@@ -22,12 +19,6 @@
     "client-name": {
       "created": "2026-10-18",
       "keep": true
-    },
-    "cypress-college": {
-      "created": "2026-10-20"
-    },
-    "dakota-flight": {
-      "created": "2026-10-20"
     },
     "demo1": {
       "created": "2026-10-18",
@@ -52,9 +43,6 @@
     "glacier-peak": {
       "created": "2026-10-29"
     },
-    "jf-aviation": {
-      "created": "2026-10-20"
-    },
     "kal-aero": {
       "created": "2026-10-22"
     },
@@ -63,9 +51,6 @@
     },
     "mississippi-aviation": {
       "created": "2026-10-22"
-    },
-    "mrfti": {
-      "created": "2026-10-20"
     },
     "noble-aire": {
       "created": "2026-10-22"
