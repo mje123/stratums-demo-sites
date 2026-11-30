@@ -1,9 +1,6 @@
 {
   "expireAfterDays": 30,
   "demos": {
-    "av-atlanta": {
-      "created": "2026-10-31"
-    },
     "client-name": {
       "created": "2026-10-18",
       "keep": true
